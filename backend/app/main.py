@@ -99,6 +99,6 @@ app.include_router(impact.router)
 app.include_router(analytics.router)
 app.include_router(tts.router)
 
-@app.get("/")
+@app.api_route("/", methods=["GET", "HEAD"])
 def read_root():
     return {"message": "Welcome to KisanVriddhi API — Empowering Farmers Through Intelligence"}
