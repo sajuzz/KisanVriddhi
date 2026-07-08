@@ -7,7 +7,7 @@ export default defineConfig(({ command }) => ({
   // Inject production API URL at build time so Vercel uses the Render backend
   define: command === 'build' ? {
     'import.meta.env.VITE_API_URL': JSON.stringify(
-      process.env.VITE_API_URL || 'https://kisanvriddhi.onrender.com'
+      process.env.VITE_API_URL || 'https://kisanvriddhi-1.onrender.com'
     )
   } : {},
   server: {

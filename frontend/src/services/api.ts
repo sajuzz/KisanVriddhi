@@ -1,4 +1,4 @@
-const API_URL = import.meta.env.VITE_API_URL || 'https://kisanvriddhi.onrender.com';
+const API_URL = import.meta.env.VITE_API_URL || 'https://kisanvriddhi-1.onrender.com';
 
 
 // API request helper with credentials configured to support secure HttpOnly tokens
@@ -234,7 +234,7 @@ export const api = {
   },
 
   getTTSAudioUrl(relativePath: string) {
-    const API_BASE = import.meta.env.VITE_API_URL || 'https://kisanvriddhi.onrender.com';
+    const API_BASE = import.meta.env.VITE_API_URL || 'https://kisanvriddhi-1.onrender.com';
     return `${API_BASE}${relativePath}`;
   },
 
